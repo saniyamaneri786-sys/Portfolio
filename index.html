@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Link to your CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>MyPortfolio.</h2>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" data-aos="fade-up" data-aos-duration="1500">
+        <h1>Hi, I'm <span class="highlight">Your Name</span></h1>
+        <p>A second-year student building clean, responsive web experiences.</p>
+        <a href="#projects" class="btn">View My Work</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" data-aos="fade-up">
+        <h2>About Me</h2>
+        <p>I am a passionate developer currently in my second year. I love turning complex problems into simple, beautiful, and intuitive designs. When I'm not coding, I'm learning new technologies to push my limits.</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" data-aos="fade-up">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">HTML5</div>
+            <div class="skill-card">CSS3 / Tailwind</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">Figma / UI Design</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" data-aos="fade-up">
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>Project One</h3>
+                <p>A responsive website built with HTML and CSS.</p>
+                <a href="#" class="link">GitHub</a> | <a href="#" class="link">Live Demo</a>
+            </div>
+            <div class="project-card">
+                <h3>Project Two</h3>
+                <p>An interactive web app using JavaScript.</p>
+                <a href="#" class="link">GitHub</a> | <a href="#" class="link">Live Demo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" data-aos="fade-up">
+        <h2>Education</h2>
+        <div class="edu-card">
+            <h3>Bachelor of Technology (or your degree)</h3>
+            <p>Your University Name | 2022 - 2026</p>
+            <p>Currently in my second year, focusing on software development and design.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" data-aos="fade-up">
+        <h2>Get In Touch</h2>
+        <p>I'm currently looking for new opportunities. My inbox is always open!</p>
+        <a href="mailto:your.email@gmail.com" class="btn">Say Hello</a>
+    </section>
+
+    <!-- Initialize Animations -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>
